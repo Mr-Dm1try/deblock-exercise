@@ -1,0 +1,18 @@
+server:
+  port: 8080
+
+spring:
+  application:
+    name: deblock-flights
+
+suppliers:
+  crazy-air:
+    base-url: http://localhost:9001/crazyair
+  tough-jet:
+    base-url: http://localhost:9002/toughjet
+
+logging:
+  level:
+    org.deblock: debug
+    org.springframework: WARN
+
